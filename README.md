@@ -2,19 +2,24 @@
 
 **Autor:** Henrique Fernandes Corradini - RA 1077304  
 **Curso:** Tecnologia em Banco de Dados  
-**Recorte:** etapas 1 a 3.
+**Recorte:** etapas 1 a 4.
 
 ## Objetivo
 Investigar como prazo, atraso e frete se associam às avaliações dos clientes da Olist e comunicar os resultados da análise exploratória com uma narrativa orientada por dados. O estudo usa o recorte histórico de 2016 a 2018; não representa a operação atual nem estabelece causalidade.
 
 ## Entregas
-- `relatorio/Projeto_Aplicado_I_Olist_Etapas_1_a_3.pdf`: documento consolidado, com a definição do projeto, proposta analítica, AED e roteiro de Data Storytelling.
-- `relatorio/Projeto_Aplicado_I_Olist_Etapas_1_e_2.pdf`: versão entregue para a etapa 2.
+- [Relatório final](relatorio/Projeto_Aplicado_I_Olist_Relatorio_Final.pdf), com definição do projeto, proposta analítica, análise exploratória, narrativa e encerramento.
+- [Slides da apresentação final](apresentacao/Apresentacao_Final_Olist.pptx) e [roteiro de gravação](apresentacao/Roteiro_de_Gravacao_Olist.pdf).
+- [Versão da etapa 3](relatorio/Projeto_Aplicado_I_Olist_Etapas_1_a_3.pdf) e [versão da etapa 2](relatorio/Projeto_Aplicado_I_Olist_Etapas_1_e_2.pdf).
 - `Analise_Exploratoria_Olist.ipynb`: notebook Python com código, verificações, resultados e gráficos.
 - `acquire.py`: obtenção da base pública oficial e registro de fontes e hashes.
 - `analyze.py`: integração, validação, estatísticas e gráficos exploratórios e narrativos.
 - `analysis/`: resultados tabulares, indicadores e figuras reproduzíveis.
 - `sources/`: metadados do conjunto de dados e registro da aquisição.
+
+## Vídeo da apresentação
+
+O link da gravação será incluído aqui após a publicação no YouTube.
 
 ## Reprodução
 Com Python 3.12 ou posterior, instale as dependências de `requirements.txt` em um ambiente virtual, execute `python acquire.py` e depois `python analyze.py`. O notebook também contém as células executáveis da análise e foi executado com a versão documentada dos dados. O conjunto público é baixado do endpoint oficial do Kaggle; não é necessário incluir os CSVs no repositório.
