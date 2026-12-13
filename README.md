@@ -19,7 +19,7 @@ Investigar como prazo, atraso e frete se associam às avaliações dos clientes 
 
 ## Vídeo da apresentação
 
-O link da gravação será incluído aqui após a publicação no YouTube.
+[Assista à apresentação final no YouTube](https://youtu.be/T8n8WVZChI4) (8 min 18 s).
 
 ## Reprodução
 Com Python 3.12 ou posterior, instale as dependências de `requirements.txt` em um ambiente virtual, execute `python acquire.py` e depois `python analyze.py`. O notebook também contém as células executáveis da análise e foi executado com a versão documentada dos dados. O conjunto público é baixado do endpoint oficial do Kaggle; não é necessário incluir os CSVs no repositório.
